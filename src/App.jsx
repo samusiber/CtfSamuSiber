@@ -94,12 +94,6 @@ function App() {
           <p className="poster-slogan"><small>Bayrağı birlikte yakalayalım!</small>Birlikte <span>Hackleyelim,</span> Birlikte Eğlenelim!</p>
         </div>
 
-        <div className="cyber-badges" aria-label="Etkinlik özellikleri">
-          <span><b>&gt;_</b> FLAG HUNT</span>
-          <span><b>&lt;/&gt;</b> WEB · OSINT · CRYPTO</span>
-          <span><b>⌘</b> TAKIMINI KUR</span>
-        </div>
-
         {time.isComplete ? (
           <div className="started">ETKİNLİK BAŞLADI</div>
         ) : (
