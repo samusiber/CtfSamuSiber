@@ -1,0 +1,19 @@
+/* Afiş görseli, metin okunabilirliğini koruyan yumuşak bir arka plan katmanıdır. */
+.page-shell {
+  background: #010511;
+}
+
+.page-shell::after {
+  inset: -18px;
+  z-index: -4;
+  background:
+    linear-gradient(180deg, rgba(1, 5, 17, .48), rgba(1, 7, 22, .68)),
+    linear-gradient(90deg, rgba(0, 8, 28, .72), transparent 30%, transparent 65%, rgba(0, 8, 28, .58)),
+    url('/ctf-poster-texture.jpeg') center 68% / cover no-repeat;
+  filter: blur(12px) saturate(1.2) contrast(1.2);
+  transform: scale(1.12);
+  opacity: .63;
+}
+
+.grid-noise { opacity: .27; }
+.orb { opacity: .28; }
